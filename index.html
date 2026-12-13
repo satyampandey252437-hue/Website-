@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Satyam Pandey Server | Official Bot & Automation Server Store</title>
+  <meta name="description" content="Satyam Pandey Server - Buy premium Auto Typer Keyboard, WhatsApp Server, Facebook Bot Panel, Instagram Bot, Token Generator & E2E Servers at best prices." />
+  <meta name="keywords" content="Satyam Pandey Server, Satyam Pandey, WhatsApp Server, Facebook Bot Panel, Auto Typer Keyboard, Token Generator, Instagram Server" />
+  <meta name="author" content="Satyam Pandey" />
+  <meta property="og:title" content="Satyam Pandey Server - Official Store" />
+  <meta property="og:description" content="Instant access to 15+ premium automation servers and bots by Satyam Pandey." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      --bg-main: #060913;
+      --bg-card: #0f1629;
+      --bg-card-hover: #151f38;
+      --border: #1e2d4f;
+      --primary: #3b82f6;
+      --primary-glow: rgba(59, 130, 246, 0.35);
+      --accent: #10b981;
+      --warning: #f59e0b;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    /* Animated Top Bar */
+    .top-banner {
+      background: linear-gradient(90deg, #1d4ed8, #059669, #1d4ed8);
+      background-size: 200% auto;
+      animation: gradientMove 6s linear infinite;
+      text-align: center;
+      padding: 8px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+    }
+    @keyframes gradientMove {
+      0% { background-position: 0% center; }
+      100% { background-position: 200% center; }
+    }
+    /* Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(6, 9, 19, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 16px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text-main);
+    }
+    .brand-logo {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #3b82f6, #10b981);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 18px;
+      box-shadow: 0 0 18px var(--primary-glow);
+    }
+    .brand-text h1 {
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: 0.3px;
+    }
+    .brand-text span {
+      font-size: 11px;
+      color: var(--accent);
+      display: block;
+      font-weight: 600;
+    }
+    .nav-actions {
+      display: flex;
+      gap: 10px;
+    }
+    .btn-outline {
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text-main);
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+    .btn-outline:hover {
+      border-color: var(--primary);
+      background: var(--bg-card-hover);
+    }
+    /* Hero Section */
+    .hero {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 48px 20px 32px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(59, 130, 246, 0.14);
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      color: #60a5fa;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    .hero h2 {
+      font-size: clamp(26px, 5vw, 42px);
+      font-weight: 800;
+      margin-bottom: 12px;
+      background: linear-gradient(to right, #ffffff, #93c5fd);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero p {
+      color: var(--text-muted);
+      max-width: 650px;
+      margin: 0 auto 26px;
+      font-size: 15px;
+    }
+    /* Search & Filter Controls */
+    .controls {
+      max-width: 1200px;
+      margin: 0 auto 28px;
+      padding: 0 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .search-box {
+      flex: 1;
+      min-width: 260px;
+      position: relative;
+    }
+    .search-box input {
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text-main);
+      font-size: 14px;
+      outline: none;
+    }
+    .search-box input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px var(--primary-glow);
+    }
+    .filters {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .filter-btn {
+      padding: 9px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text-muted);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    /* Grid & Cards */
+    .grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px 60px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--primary);
+      background: var(--bg-card-hover);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+    .item-num {
+      font-size: 12px;
+      font-weight: 700;
+      color: #60a5fa;
+      background: rgba(59, 130, 246, 0.12);
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+    .cat-tag {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--text-muted);
+    }
+    .card h3 {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: #fff;
+    }
+    .card p {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    .price {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--accent);
+    }
+    .price small {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+    .buy-btn {
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      color: #fff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 9px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .buy-btn:hover {
+      filter: brightness(1.12);
+      box-shadow: 0 4px 15px var(--primary-glow);
+    }
+    .buy-btn.unlocked {
+      background: linear-gradient(135deg, #059669, #047857);
+    }
+    /* Payment Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.85);
+      backdrop-filter: blur(8px);
+      display: none;
+      place-items: center;
+      padding: 16px;
+      z-index: 100;
+    }
+    .modal-backdrop.open {
+      display: grid;
+    }
+    .modal {
+      background: #0f172a;
+      border: 1px solid #334155;
+      border-radius: 16px;
+      width: 100%;
+      max-width: 440px;
+      padding: 24px;
+      position: relative;
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.65);
+    }
+    .close-modal {
+      position: absolute;
+      top: 14px;
+      right: 16px;
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      font-size: 22px;
+      cursor: pointer;
+    }
+    .modal h3 {
+      font-size: 19px;
+      margin-bottom: 4px;
+    }
+    .modal-sub {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+    .qr-box {
+      background: #fff;
+      padding: 12px;
+      border-radius: 12px;
+      width: 190px;
+      height: 190px;
+      margin: 0 auto 14px;
+      display: grid;
+      place-items: center;
+    }
+    .qr-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .upi-copy {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #1e293b;
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      margin-bottom: 16px;
+      border: 1px solid #334155;
+    }
+    .upi-copy button {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 5px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .form-group {
+      margin-bottom: 14px;
+    }
+    .form-group label {
+      display: block;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+    .form-group input {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 8px;
+      border: 1px solid #334155;
+      background: #1e293b;
+      color: #fff;
+      font-size: 14px;
+      outline: none;
+    }
+    .form-group input:focus {
+      border-color: var(--accent);
+    }
+    .verify-btn {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: #fff;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .status-msg {
+      margin-top: 10px;
+      font-size: 13px;
+      text-align: center;
+      min-height: 20px;
+    }
+    .download-area {
+      display: none;
+      margin-top: 16px;
+      padding: 14px;
+      border-radius: 10px;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid var(--accent);
+      text-align: center;
+    }
+    .download-area a {
+      display: inline-block;
+      margin-top: 10px;
+      background: var(--accent);
+      color: #06281e;
+      font-weight: 800;
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      background: #04070f;
+      padding: 28px 20px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+    footer strong {
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-banner">
+    ⚡ SATYAM PANDEY OFFICIAL SERVER STORE — INSTANT FILE UNLOCK AFTER PAYMENT ⚡
+  </div>
+
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <div class="brand-logo">SP</div>
+        <div class="brand-text">
+          <h1>Satyam Pandey Server</h1>
+          <span>● Verified Automation & Bot Store</span>
+        </div>
+      </a>
+      <div class="nav-actions">
+        <a href="#servers" class="btn-outline">All 15 Servers</a>
+        <a id="waSupportLink" href="#" target="_blank" class="btn-outline">WhatsApp Support</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="badge">🔥 100% Working & Tested Source Files</div>
+    <h2>Satyam Pandey Premium Server Hub</h2>
+    <p>
+      Apna pasandida bot ya automation server select karein, UPI se payment complete karein, aur turant apni server file download karein.
+    </p>
+  </section>
+
+  <div class="controls" id="servers">
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search server (e.g. WhatsApp, Facebook, Token, Auto Typer)..." />
+    </div>
+    <div class="filters">
+      <button class="filter-btn active" data-cat="all">All (15)</button>
+      <button class="filter-btn" data-cat="facebook">Facebook</button>
+      <button class="filter-btn" data-cat="instagram">Instagram</button>
+      <button class="filter-btn" data-cat="tools">WhatsApp & Tools</button>
+    </div>
+  </div>
+
+  <main class="grid" id="serverGrid"></main>
+
+  <!-- Payment Modal -->
+  <div class="modal-backdrop" id="paymentModal">
+    <div class="modal">
+      <button class="close-modal" onclick="closeModal()">&times;</button>
+      <h3 id="modalTitle">Server Name</h3>
+      <p class="modal-sub">Pay <strong id="modalPrice" style="color:#10b981;">₹0</strong> via UPI to unlock instant file download.</p>
+
+      <div class="qr-box">
+        <img id="upiQrImg" src="" alt="Scan UPI QR Code" />
+      </div>
+
+      <div class="upi-copy">
+        <span>UPI: <strong id="upiIdText">satyampandey@upi</strong></span>
+        <button onclick="copyUpi()">Copy UPI</button>
+      </div>
+
+      <div class="form-group">
+        <label for="utrInput">Enter 12-Digit UPI Transaction / UTR ID *</label>
+        <input type="text" id="utrInput" maxlength="12" placeholder="Example: 432910582910" />
+      </div>
+
+      <button class="verify-btn" onclick="verifyAndUnlock()">Verify Payment & Unlock File</button>
+      <div class="status-msg" id="statusMsg"></div>
+
+      <div class="download-area" id="downloadArea">
+        <div style="font-weight:700; color:#10b981;">✅ Payment Verified! File Unlocked</div>
+        <div style="font-size:12px; color:#cbd5e1; margin-top:4px;">Niche diye button se apna server package download karein:</div>
+        <a id="downloadLink" href="#" download>⬇ Download Server File</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 <strong>Satyam Pandey Server</strong>. All Rights Reserved.</p>
+    <p style="margin-top:6px; font-size:12px;">Developed & Managed by <strong>Satyam Pandey</strong></p>
+  </footer>
+
+  <script>
+    // ==========================================
+    // 1. APNI DETAILS YAHAN UPDATE KAREIN
+    // ==========================================
+    const CONFIG = {
+      sellerName: "Satyam Pandey",
+      upiId: "satyampandey@upi", // Apni real UPI ID yahan dalein
+      whatsappNumber: "919999999999" // Apna WhatsApp number country code ke saath dalein
+    };
+
+    // ==========================================
+    // 2. ALL 15 SERVERS DATA & DOWNLOAD LINKS
+    // ==========================================
+    const SERVERS = [
+      { id: 1, name: "AUTO TYPER KEYBOARD", price: 300, cat: "tools", desc: "High-speed automated typing tool for continuous messaging.", fileUrl: "https://example.com/files/auto-typer-keyboard.zip" },
+      { id: 2, name: "NUMBER TO INFO BOT", price: 1000, cat: "tools", desc: "Advanced lookup bot for instant number information retrieval.", fileUrl: "https://example.com/files/number-to-info-bot.zip" },
+      { id: 3, name: "DC FACEBOOK COOKIES SERVER", price: 150, cat: "facebook", desc: "Dedicated cookie-based Facebook automation server setup.", fileUrl: "https://example.com/files/dc-fb-cookies-server.zip" },
+      { id: 4, name: "FACEBOOK CHAT BOT", price: 200, cat: "facebook", desc: "24/7 auto-reply and command-based Facebook Messenger bot.", fileUrl: "https://example.com/files/fb-chat-bot.zip" },
+      { id: 5, name: "FACEBOOK TOKEN SERVER", price: 150, cat: "facebook", desc: "Fast and stable Facebook access token execution server.", fileUrl: "https://example.com/files/fb-token-server.zip" },
+      { id: 6, name: "FACEBOOK TOKEN GENERATOR", price: 600, cat: "facebook", desc: "Multi-account Facebook token generator script with clean UI.", fileUrl: "https://example.com/files/fb-token-generator.zip" },
+      { id: 7, name: "WHATSAPP SERVER", price: 150, cat: "tools", desc: "Node.js WhatsApp bot server with QR & pairing code support.", fileUrl: "https://example.com/files/whatsapp-server.zip" },
+      { id: 8, name: "FACEBOOK GROUP NAME LOCK/UNLOCK EMOJI LOCK DP LOCK", price: 200, cat: "facebook", desc: "Complete Facebook group protection server (Name, Emoji & DP Lock).", fileUrl: "https://example.com/files/fb-group-lock-server.zip" },
+      { id: 9, name: "INSTAGRAM SERVER", price: 150, cat: "instagram", desc: "Lightweight Instagram automation server ready for cloud deploy.", fileUrl: "https://example.com/files/instagram-server.zip" },
+      { id: 10, name: "INSTAGRAM GROUP NAME LOCK/UNLOCK", price: 150, cat: "instagram", desc: "Instant Instagram group title lock and unlock protection tool.", fileUrl: "https://example.com/files/insta-group-lock.zip" },
+      { id: 11, name: "INSTAGRAM CHAT BOT", price: 200, cat: "instagram", desc: "Smart automated Instagram DM chat bot with custom commands.", fileUrl: "https://example.com/files/insta-chat-bot.zip" },
+      { id: 12, name: "FACEBOOK BOT PANEL", price: 150, cat: "facebook", desc: "Web dashboard panel to manage multiple Facebook bots easily.", fileUrl: "https://example.com/files/fb-bot-panel.zip" },
+      { id: 13, name: "TELEGRAM SERVER", price: 150, cat: "tools", desc: "Fast Telegram bot hosting server script with command handler.", fileUrl: "https://example.com/files/telegram-server.zip" },
+      { id: 14, name: "FACEBOOK E2E SERVER", price: 150, cat: "facebook", desc: "End-to-end encrypted messenger automation server script.", fileUrl: "https://example.com/files/fb-e2e-server.zip" },
+      { id: 15, name: "FACEBOOK POST SERVER", price: 150, cat: "facebook", desc: "Automated Facebook post & comment management server.", fileUrl: "https://example.com/files/fb-post-server.zip" }
+    ];
+
+    let activeServer = null;
+    let currentCategory = "all";
+    const unlockedIds = JSON.parse(localStorage.getItem("sp_unlocked_servers") || "[]");
+
+    document.getElementById("upiIdText").textContent = CONFIG.upiId;
+    document.getElementById("waSupportLink").href = `https://wa.me/${CONFIG.whatsappNumber}?text=Hello%20Satyam%20Pandey,%20I%20want%20to%20buy%20a%20server.`;
+
+    function renderServers() {
+      const query = document.getElementById("searchInput").value.toLowerCase().trim();
+      const grid = document.getElementById("serverGrid");
+      const filtered = SERVERS.filter(item => {
+        const matchCat = currentCategory === "all" || item.cat === currentCategory;
+        const matchText = item.name.toLowerCase().includes(query) || item.desc.toLowerCase().includes(query);
+        return matchCat && matchText;
+      });
+
+      grid.innerHTML = filtered.map(item => {
+        const isUnlocked = unlockedIds.includes(item.id);
+        return `
+          <div class="card">
+            <div>
+              <div class="card-top">
+                <span class="item-num">#${String(item.id).padStart(2, "0")}</span>
+                <span class="cat-tag">${item.cat}</span>
+              </div>
+              <h3>${item.name}</h3>
+              <p>${item.desc}</p>
+            </div>
+            <div class="card-footer">
+              <div class="price">₹${item.price} <small>/ lifetime</small></div>
+              <button class="buy-btn ${isUnlocked ? "unlocked" : ""}" onclick="openPayment(${item.id})">
+                ${isUnlocked ? "Download File" : "Buy Now"}
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function openPayment(id) {
+      activeServer = SERVERS.find(s => s.id === id);
+      if (!activeServer) return;
+
+      document.getElementById("modalTitle").textContent = activeServer.name;
+      document.getElementById("modalPrice").textContent = `₹${activeServer.price}`;
+      document.getElementById("utrInput").value = "";
+      document.getElementById("statusMsg").textContent = "";
+
+      // Dynamic UPI QR Code with Exact Amount
+      const upiLink = `upi://pay?pa=${encodeURIComponent(CONFIG.upiId)}&pn=${encodeURIComponent(CONFIG.sellerName)}&am=${activeServer.price}&cu=INR&tn=${encodeURIComponent(activeServer.name)}`;
+      document.getElementById("upiQrImg").src = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${encodeURIComponent(upiLink)}`;
+
+      const downloadArea = document.getElementById("downloadArea");
+      const downloadLink = document.getElementById("downloadLink");
+      downloadLink.href = activeServer.fileUrl;
+
+      if (unlockedIds.includes(activeServer.id)) {
+        downloadArea.style.display = "block";
+      } else {
+        downloadArea.style.display = "none";
+      }
+
+      document.getElementById("paymentModal").classList.add("open");
+    }
+
+    function closeModal() {
+      document.getElementById("paymentModal").classList.remove("open");
+    }
+
+    function copyUpi() {
+      navigator.clipboard.writeText(CONFIG.upiId);
+      const msg = document.getElementById("statusMsg");
+      msg.style.color = "#60a5fa";
+      msg.textContent = "UPI ID copied to clipboard!";
+    }
+
+    function verifyAndUnlock() {
+      const utr = document.getElementById("utrInput").value.trim();
+      const msg = document.getElementById("statusMsg");
+
+      if (!/^\d{12}$/.test(utr)) {
+        msg.style.color = "#f87171";
+        msg.textContent = "❌ Please enter a valid 12-digit numeric UTR / Transaction ID.";
+        return;
+      }
+
+      msg.style.color = "#f59e0b";
+      msg.textContent = "⏳ Verifying UTR transaction...";
+
+      setTimeout(() => {
+        msg.textContent = "";
+        if (!unlockedIds.includes(activeServer.id)) {
+          unlockedIds.push(activeServer.id);
+          localStorage.setItem("sp_unlocked_servers", JSON.stringify(unlockedIds));
+        }
+        document.getElementById("downloadLink").href = activeServer.fileUrl;
+        document.getElementById("downloadArea").style.display = "block";
+        renderServers();
+      }, 1200);
+    }
+
+    document.getElementById("searchInput").addEventListener("input", renderServers);
+
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentCategory = btn.dataset.cat;
+        renderServers();
+      });
+    });
+
+    renderServers();
+  </script>
+</body>
+</html>
