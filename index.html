@@ -8,7 +8,7 @@
   <meta name="keywords" content="Satyam Pandey Server, Satyam Pandey, WhatsApp Server, Facebook Bot Panel, Auto Typer Keyboard, Token Generator, Instagram Server" />
   <meta name="author" content="Satyam Pandey" />
   <meta property="og:title" content="Satyam Pandey Server - Official Store" />
-  <meta property="og:description" content="Instant access to 15+ premium automation servers and bots by Satyam Pandey." />
+  <meta property="og:description" content="Instant access to 23+ premium automation servers and bots by Satyam Pandey." />
   <meta property="og:type" content="website" />
   <style>
     :root {
@@ -247,7 +247,7 @@
       color: var(--text-muted);
     }
     .card h3 {
-      font-size: 17px;
+      font-size: 16.5px;
       font-weight: 700;
       margin-bottom: 8px;
       color: #fff;
@@ -458,7 +458,7 @@
         </div>
       </a>
       <div class="nav-actions">
-        <a href="#servers" class="btn-outline">All 15 Servers</a>
+        <a href="#servers" class="btn-outline" id="navServerCount">All 23 Servers</a>
         <a id="waSupportLink" href="#" target="_blank" class="btn-outline">WhatsApp Support</a>
       </div>
     </div>
@@ -474,10 +474,10 @@
 
   <div class="controls" id="servers">
     <div class="search-box">
-      <input type="text" id="searchInput" placeholder="Search server (e.g. WhatsApp, Facebook, Token, Auto Typer)..." />
+      <input type="text" id="searchInput" placeholder="Search server (e.g. WhatsApp, Facebook, Darinda, Token, Music Bot)..." />
     </div>
     <div class="filters">
-      <button class="filter-btn active" data-cat="all">All (15)</button>
+      <button class="filter-btn active" data-cat="all" id="allFilterBtn">All (23)</button>
       <button class="filter-btn" data-cat="facebook">Facebook</button>
       <button class="filter-btn" data-cat="instagram">Instagram</button>
       <button class="filter-btn" data-cat="tools">WhatsApp & Tools</button>
@@ -498,7 +498,7 @@
       </div>
 
       <div class="upi-copy">
-        <span>UPI: <strong id="upiIdText">satyampandey@upi</strong></span>
+        <span>UPI: <strong id="upiIdText">7007349948-2@axl</strong></span>
         <button onclick="copyUpi()">Copy UPI</button>
       </div>
 
@@ -529,12 +529,12 @@
     // ==========================================
     const CONFIG = {
       sellerName: "Satyam Pandey",
-      upiId: "7007349948-2@axl", // Apni real UPI ID yahan dalein
-      whatsappNumber: "917007349948" // Apna WhatsApp number country code ke saath dalein
+      upiId: "7007349948-2@axl",
+      whatsappNumber: "917007349948"
     };
 
     // ==========================================
-    // 2. ALL 15 SERVERS DATA & DOWNLOAD LINKS
+    // 2. ALL 23 UNIQUE SERVERS & BOTS DATA
     // ==========================================
     const SERVERS = [
       { id: 1, name: "AUTO TYPER KEYBOARD", price: 300, cat: "tools", desc: "High-speed automated typing tool for continuous messaging.", fileUrl: "https://example.com/files/auto-typer-keyboard.zip" },
@@ -551,7 +551,15 @@
       { id: 12, name: "FACEBOOK BOT PANEL", price: 150, cat: "facebook", desc: "Web dashboard panel to manage multiple Facebook bots easily.", fileUrl: "https://example.com/files/fb-bot-panel.zip" },
       { id: 13, name: "TELEGRAM SERVER", price: 150, cat: "tools", desc: "Fast Telegram bot hosting server script with command handler.", fileUrl: "https://example.com/files/telegram-server.zip" },
       { id: 14, name: "FACEBOOK E2E SERVER", price: 150, cat: "facebook", desc: "End-to-end encrypted messenger automation server script.", fileUrl: "https://example.com/files/fb-e2e-server.zip" },
-      { id: 15, name: "FACEBOOK POST SERVER", price: 150, cat: "facebook", desc: "Automated Facebook post & comment management server.", fileUrl: "https://example.com/files/fb-post-server.zip" }
+      { id: 15, name: "FACEBOOK POST SERVER", price: 150, cat: "facebook", desc: "Automated Facebook post & comment management server.", fileUrl: "https://example.com/files/fb-post-server.zip" },
+      { id: 16, name: "DARINDA BOT", price: 150, cat: "facebook", desc: "High-speed multi-command Darinda automation bot script.", fileUrl: "https://example.com/files/darinda-bot.zip" },
+      { id: 17, name: "COOKIES TO TOKEN GENERATOR", price: 100, cat: "facebook", desc: "Instant converter script to extract valid access tokens from cookies.", fileUrl: "https://example.com/files/cookies-to-token-generator.zip" },
+      { id: 18, name: "TOKEN NIKALNE WALA APP", price: 200, cat: "tools", desc: "Easy-to-use Android APK tool to extract account tokens directly.", fileUrl: "https://example.com/files/token-nikalne-wala-app.zip" },
+      { id: 19, name: "TOKEN NIKALNE WALA SERVER", price: 100, cat: "tools", desc: "Fast web-based server panel to extract and verify tokens online.", fileUrl: "https://example.com/files/token-nikalne-wala-server.zip" },
+      { id: 20, name: "EK HI SERVER SE GROUP NAME LOCK NICKNAME LOCK AUR MESSAGE BHI BHEJE", price: 250, cat: "facebook", desc: "All-in-one server with Group Name Lock, Nickname Lock & Auto Messaging.", fileUrl: "https://example.com/files/all-in-one-lock-msg-server.zip" },
+      { id: 21, name: "FACEBOOK MUSIC BOT AUR USME KAI SAARE FEATURES", price: 150, cat: "facebook", desc: "Feature-packed Facebook Messenger music bot with song play & fun commands.", fileUrl: "https://example.com/files/fb-music-bot-pro.zip" },
+      { id: 22, name: "EK HI SERVER SE GROUP NAME LOCK UNLOCK NICKNAME LOCK UNLOCK AUR GROUP NAME CHANGER", price: 250, cat: "facebook", desc: "Complete Group Name Lock/Unlock, Nickname Lock/Unlock & Auto Name Changer server.", fileUrl: "https://example.com/files/group-nickname-lock-changer.zip" },
+      { id: 23, name: "WHATSAPP BOT SAATH ME BOT KA APP BHI", price: 200, cat: "tools", desc: "Complete WhatsApp Bot server package bundled with dedicated Android App.", fileUrl: "https://example.com/files/whatsapp-bot-with-app.zip" }
     ];
 
     let activeServer = null;
@@ -560,6 +568,8 @@
 
     document.getElementById("upiIdText").textContent = CONFIG.upiId;
     document.getElementById("waSupportLink").href = `https://wa.me/${CONFIG.whatsappNumber}?text=Hello%20Satyam%20Pandey,%20I%20want%20to%20buy%20a%20server.`;
+    document.getElementById("navServerCount").textContent = `All ${SERVERS.length} Servers`;
+    document.getElementById("allFilterBtn").textContent = `All (${SERVERS.length})`;
 
     function renderServers() {
       const query = document.getElementById("searchInput").value.toLowerCase().trim();
